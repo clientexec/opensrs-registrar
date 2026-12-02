@@ -969,7 +969,7 @@ class OpenSRS
                                     <item key='{$num}'>
                                         <dt_assoc>\n";
                 foreach (array_keys($record) as $i) {
-                    $request .= "\t\t\t\t\t\t\t\t\t\t\t<item key='{$i}'>{$record[$i]}</item>\n";
+                    $request .= "\t\t\t\t\t\t\t\t\t\t\t<item key='{$i}'>" . htmlspecialchars((string) $record[$i], ENT_QUOTES | ENT_XML1, 'UTF-8') . "</item>\n";
                 }
 
                 $request .= "\t\t\t\t\t\t\t\t\t\t</dt_assoc>
